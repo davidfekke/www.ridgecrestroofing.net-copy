@@ -242,6 +242,18 @@ export const ContactSection = () => {
             >
               {isSubmitting ? "Submitting..." : "Book Free Inspection"}
             </button>
+
+            <div>
+              <input
+                type="checkbox"
+                name="consent"
+                className="mr-2"
+                disabled={isSubmitting}
+              />
+              <label className="block text-white/70 text-sm mb-1.5 font-medium">
+                Yes, I agree to receive text messages and phone calls from RidgeCrest Roofing regarding my roof inspection and roofing services at the number provided. Message & data rates may apply. Reply STOP to opt out.
+              </label>
+            </div>
           </form>
         )}
       </div>
